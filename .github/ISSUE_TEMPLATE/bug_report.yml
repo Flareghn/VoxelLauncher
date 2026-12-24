@@ -1,0 +1,65 @@
+name: "Баг-репорт / Bug report"
+description: "Повідомити про помилку у Voxel Launcher"
+title: "[Bug]: "
+labels:
+  - "bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Дякуємо за репорт! Якщо ви скопіювали звіт із вікна **«Повідомити про баг»** у лаунчері — просто вставте його нижче або заповніть поля вручну.
+        **Порада:** для швидкого репорту зі скріншотом можна також написати нашому Telegram-боту.
+
+  - type: input
+    id: launcher_version
+    attributes:
+      label: "Версія лаунчера"
+      placeholder: "Напр. 0.1.9 RELEASE"
+    validations:
+      required: true
+
+  - type: input
+    id: mc_loader
+    attributes:
+      label: "Версія Minecraft / лоадер"
+      placeholder: "Напр. 1.21.1 / Fabric 0.16.x"
+    validations:
+      required: true
+
+  - type: input
+    id: os_java
+    attributes:
+      label: "ОС та Java"
+      placeholder: "Напр. Windows 11 x64, Java 21 (managed)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Опис бага"
+      description: "Що саме сталося і що ви очікували побачити?"
+      placeholder: "Опишіть проблему..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Кроки відтворення"
+      description: "Як можна повторити цю помилку?"
+      placeholder: |
+        1. Відкрив розділ ...
+        2. Натиснув ...
+        3. Отримав помилку ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Логи / скріншот"
+      description: "Вставте фрагмент логу (краш-репорту) або перетягніть скріншот/відео сюди."
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Швидкий баг-репорт у Telegram-боті"
+    url: "https://t.me/voxelmc_bot?start=bug"
+    about: "Надішліть опис бага, скріншот або .log файл напряму розробнику через Telegram."
